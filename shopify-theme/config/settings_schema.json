@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Password Page",
+    "settings": [
+      { "type": "image_picker", "id": "logo", "label": "Logo" },
+      { "type": "text", "id": "video_url", "label": "Background video (MP4 URL)", "default": "https://videos.files.wordpress.com/3pMlvEgf/img_0606.mp4" },
+      { "type": "text", "id": "audio_url", "label": "Background audio (MP3 URL)", "default": "" },
+      { "type": "checkbox", "id": "enable_audio", "label": "Enable background audio", "default": false },
+      { "type": "text", "id": "message_text", "label": "Message text", "default": "We'll be back soon." },
+      { "type": "checkbox", "id": "show_password_button", "label": "Show password button", "default": true },
+      { "type": "text", "id": "password_button_label", "label": "Password button label", "default": "Enter with password" },
+      { "type": "text", "id": "instagram_url", "label": "Instagram URL", "default": "" },
+      { "type": "text", "id": "x_url", "label": "X (Twitter) URL", "default": "" },
+      { "type": "text", "id": "discord_url", "label": "Discord URL", "default": "" }
+    ]
+  }
+]
